@@ -1,0 +1,8 @@
+streamlit
+transformers
+torch
+textblob
+pandas
+requests
+yfinance
+ta
